@@ -5,9 +5,9 @@ description: "A reflective academic blog on physiotherapy education, VR, AI, hea
 # Email / Social media user names used by the minima theme:
 # All of these are optional and can be removed or commented out
 email: "yutakwing001@mail.com"
-twitter_username: "@YuTakWing"
-github_username: "githubuser"
-linkedin_username: "@yutakwing001"
+twitter_username: #"@YuTakWing"
+github_username: #"YuTakWing"
+linkedin_username: #"@yutakwing001"
 #facebook_username: username
 #flickr_username: username
 #instagram_username: username
