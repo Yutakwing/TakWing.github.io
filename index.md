@@ -1,5 +1,1 @@
-Here you can say lots of fun things about your site.
-
-Maybe say a some things about yourself.
-
-Or maybe what you plan to blog about.
+Tak Wing (Tommy) is a physiotherapy educator and researcher based in Hong Kong. His work focuses on health professions education, virtual reality, artificial intelligence, clinical reasoning, and curriculum innovation. He is particularly interested in how emerging technologies can be meaningfully integrated into teaching and learning to support student engagement, professional reasoning, and educational transformation. Through this blog, he reflects on academic practice, physiotherapy education, digital learning, and the evolving role of technology in higher education.
